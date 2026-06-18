@@ -1,0 +1,15 @@
+# Operating system metadata
+Thumbs.db
+Desktop.ini
+
+# Office temporary lock files
+~$*
+
+# COMSOL lock/autosave files
+*.mph.lock
+*.mph.autosave
+
+# Local scratch/output folders
+tmp/
+temp/
+outputs/tmp/
